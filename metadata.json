@@ -1,0 +1,6 @@
+{
+  "name": "Apa nak makan tonight?",
+  "description": "A colorful, single-page app to randomly decide what to eat for dinner from a list of Malaysian classics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
